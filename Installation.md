@@ -191,12 +191,6 @@ The `-uhm` argument tells the `SARndbox` application to apply an elevation colou
 
 The instructions above get the AR Sandbox software installed and running, but there are still a lot of (optional) improvements to be made. The following steps automate full-screen display and tool bindings, configure multiple displays, etc.
 
-#### Step 13: Create Per-application Configuration File Directory
-
-The Vrui VR toolkit supports per-application configuration files, to set display or interaction options, or pre-bind regularly-used tools. These configuration files are stored in a directory `~/.config/Vrui-<version>/Applications` and are given the same name as the application to which they belong, plus a .cfg extension. Create the configuration file directory by running it in a terminal window:
-
-	mkdir -p ~/.config/Vrui-8.0/Applications
-
 #### Step 14: Create Configuration File for CalibrateProjector
 
 Create a configuration file for the `CalibrateProjector` application using the xed text editor:

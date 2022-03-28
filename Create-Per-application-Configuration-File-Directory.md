@@ -1,0 +1,3 @@
+The Vrui VR toolkit supports per-application configuration files, to set display or interaction options, or pre-bind regularly-used tools. These configuration files are stored in a directory `~/.config/Vrui-<version>/Applications` and are given the same name as the application to which they belong, plus a .cfg extension. Create the configuration file directory by running it in a terminal window:
+
+	mkdir -p ~/.config/Vrui-8.0/Applications

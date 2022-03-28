@@ -1,5 +1,3 @@
-# Command Line Arguments
-
 The SARndbox has a plethora of command-line arguments that can be used to configure your sandbox without requiring changes in your files.
 
  Command | Default | Description 
